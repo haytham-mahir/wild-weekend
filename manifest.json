@@ -1,0 +1,12 @@
+{
+  "name": "Wild Weekend · Dec 11–13",
+  "short_name": "Weekend",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#0f1a15",
+  "theme_color": "#14231c",
+  "icons": [
+    { "src": "icon.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "icon.svg", "sizes": "any", "type": "image/svg+xml" }
+  ]
+}
